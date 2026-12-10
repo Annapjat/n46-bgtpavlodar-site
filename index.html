@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pavlodar BGT — детейлинг и доработка авто в Павлодаре</title>
+<meta name="description" content="Полировка и керамика, защита кузова, Bi-LED оптика, электропороги, доводчики, камеры 360 и Starlink в одной студии в Павлодаре.">
+<meta property="og:title" content="Pavlodar BGT — детейлинг и доработка авто в Павлодаре">
+<meta property="og:description" content="Полировка, керамика, защита кузова, Bi-LED оптика, пороги, доводчики, камеры 360, Starlink — в одной студии.">
+<meta property="og:image" content="https://annapjat.github.io/n46-bgtpavlodar-site/og.jpg?v=1">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0c0f;--s1:#14161b;--s2:#1c1f26;--line:rgba(255,255,255,.09);--tx:#f3f4f6;--mu:#aab0bb;--red:#d9231b;--red2:#b81c15;--w:1180px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--tx);font:400 17px/1.6 Onest,system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+section,[id]{scroll-margin-top:76px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+.demo{background:#f2f2f2;color:#111;text-align:center;font-size:15px;font-weight:600;padding:6px 12px}
+header.top{position:sticky;top:0;z-index:50;background:rgba(11,12,15,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;height:64px}
+.logo{font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.logo b{color:#ff5a4e}
+.nav{display:flex;gap:22px;margin-left:auto}
+.nav a{text-decoration:none;color:var(--mu);font-size:16px}
+.nav a:hover{color:var(--tx)}
+.lang{display:flex;gap:2px;margin-left:8px}
+.lang button{background:none;border:0;color:var(--mu);font:600 14px Onest,sans-serif;padding:8px 7px;cursor:pointer;border-radius:6px}
+.lang button.on{color:var(--tx);background:var(--s2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:16px 26px;border-radius:12px;border:0;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--red2)}
+.btn:active{transform:scale(.97)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.28)}
+.btn.ghost:hover{background:rgba(255,255,255,.06)}
+.top .btn{padding:10px 16px;font-size:15px}
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:64px 0 72px}
+.hex{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.55}
+.hex path{fill:none;stroke:#fff;stroke-width:2;opacity:.06}
+.hex path.lit{animation:lamp 5.5s ease-in-out infinite}
+@keyframes lamp{0%,100%{opacity:.06}40%,60%{opacity:.5}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.kick{color:var(--mu);font-size:17px;margin-bottom:14px}
+h1{font-size:clamp(36px,5.4vw,64px);line-height:1.04;font-weight:800;letter-spacing:-.02em}
+h1 .shine{position:relative;display:inline-block;color:#fff}
+.lead{color:#d3d6dc;font-size:19px;max-width:560px;margin:22px 0 30px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;color:var(--mu);font-size:16px}
+.trust b{display:block;color:var(--tx);font-size:24px;font-weight:800}
+.frame{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--s1)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.06);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.frame.in img{transform:scale(1)}
+.frame::after{content:"";position:absolute;inset:-20% auto -20% -60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.22),transparent);transform:skewX(-18deg);animation:glare 6s ease-in-out 1.2s infinite}
+@keyframes glare{0%{left:-60%}35%,100%{left:130%}}
+.frame figcaption{position:absolute;left:14px;bottom:14px;background:rgba(0,0,0,.6);padding:6px 12px;border-radius:8px;font-size:15px}
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.mask{display:block;overflow:hidden}
+.mask>span{display:block;transform:translateY(105%);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.in .mask>span,.mask.in>span{transform:none}
+/* sections */
+.sec{padding:84px 0}
+.sec.alt{background:var(--s1)}
+h2{font-size:clamp(28px,3.6vw,44px);line-height:1.12;font-weight:800;letter-spacing:-.015em;margin-bottom:14px}
+.sub{color:var(--mu);font-size:18px;max-width:680px;margin-bottom:40px}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why div{background:var(--s2);border-radius:16px;padding:26px}
+.why b{display:block;font-size:26px;font-weight:800;line-height:1.1;margin-bottom:8px}
+.why p{color:var(--mu);font-size:16px}
+.grp{margin-bottom:46px}
+.grp h3{font-size:22px;margin-bottom:16px;display:flex;align-items:baseline;gap:12px}
+.grp h3 small{color:var(--mu);font-weight:400;font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--s2);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px;transition:transform .3s,background .3s}
+.card:hover{transform:translateY(-4px);background:#232731}
+.card h4{font-size:19px;line-height:1.25}
+.card p{color:var(--mu);font-size:16px;flex:1}
+.card .pr{font-weight:700;font-size:17px}
+.card a{color:#fff;font-weight:600;font-size:16px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);align-self:flex-start;margin-top:4px}
+.svc-photo{display:grid;grid-template-columns:280px 1fr;gap:20px;align-items:stretch}
+.svc-photo>img{border-radius:16px;width:100%;height:100%;object-fit:cover;min-height:260px}
+/* picker */
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.step{margin-bottom:24px}
+.step>label,.step>p{display:block;font-weight:700;margin-bottom:10px;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--s2);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font:500 16px Onest,sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+.chip[aria-pressed=true]{background:#fff;color:#111;border-color:#fff}
+input[type=text]{width:100%;background:var(--s2);border:1px solid var(--line);color:var(--tx);border-radius:10px;padding:14px;font:400 17px Onest,sans-serif}
+input:focus-visible,.chip:focus-visible,.btn:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.msg{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px;position:sticky;top:90px}
+.msg pre{white-space:pre-wrap;font:400 16px/1.55 Onest,sans-serif;color:#dfe2e7;margin:10px 0 18px;min-height:120px}
+.msg .btn{width:100%}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gal figure{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:3/4;background:var(--s2);cursor:zoom-in}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:15px;line-height:1.35}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:90;display:none;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}
+.lb img{max-height:86vh;width:auto;border-radius:12px}
+.lb button{position:absolute;top:14px;right:14px;background:#fff;color:#111;border:0;border-radius:10px;font:700 16px Onest,sans-serif;padding:10px 14px;cursor:pointer}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.steps div{counter-increment:s;padding-top:18px;border-top:2px solid rgba(255,255,255,.18)}
+.steps div::before{content:counter(s);display:block;font-size:40px;font-weight:800;color:#ff5a4e;line-height:1;margin-bottom:10px}
+.steps h3{font-size:19px;margin-bottom:6px}
+.steps p{color:var(--mu);font-size:16px}
+/* reviews */
+.rev{display:flex;gap:32px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--s2);border-radius:20px;padding:36px}
+.rev b{font-size:52px;font-weight:800;line-height:1}
+.rev p{color:var(--mu);max-width:520px}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--mu);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:#cfd3da;margin-top:10px;max-width:760px}
+/* contacts */
+.cont{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.cont dl{display:grid;gap:18px}
+.cont dt{color:var(--mu);font-size:15px}
+.cont dd{font-size:19px;font-weight:600}
+.cont dd a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.cont img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%}
+footer{padding:28px 0 110px;color:var(--mu);font-size:15px;border-top:1px solid var(--line)}
+.bar{display:none}
+@media (max-width:1000px){.why{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr 1fr}.gal{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:1fr 1fr}.nav{display:none}}
+@media (max-width:760px){
+ body{font-size:16px}
+ .hero{padding:32px 0 48px}
+ .hero .wrap{grid-template-columns:1fr;gap:28px}
+ .frame{aspect-ratio:4/3}
+ .lead{font-size:17px}
+ .ctas .btn{width:100%}
+ .why,.cards,.steps,.pick,.cont{grid-template-columns:1fr}
+ .svc-photo{grid-template-columns:1fr}
+ .svc-photo>img{min-height:0;aspect-ratio:16/10}
+ .gal{grid-template-columns:1fr 1fr}
+ .sec{padding:60px 0}
+ .msg{position:static}
+ .top .btn{display:none}
+ .rev{padding:26px}
+ .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(11,12,15,.94);border-top:1px solid var(--line)}
+ .bar .btn{width:100%}
+}
+@media (max-width:360px){.wrap{padding:0 16px}.logo{font-size:18px}.lang button{padding:8px 5px}.gal{grid-template-columns:1fr}h1{font-size:34px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.mask>span{transform:none}.frame img{transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo" data-i="demo">Демо-версия сайта, подготовлено Verba</div>
+<header class="top"><div class="wrap">
+ <a class="logo" href="#top">Pavlodar <b>BGT</b></a>
+ <nav class="nav"><a href="#uslugi" data-i="n1">Услуги</a><a href="#podbor" data-i="n2">Подбор</a><a href="#raboty" data-i="n3">Работы</a><a href="#kontakty" data-i="n4">Контакты</a></nav>
+ <div class="lang"><button data-l="ru" class="on">РУС</button><button data-l="kk">ҚАЗ</button><button data-l="en">ENG</button></div>
+ <a class="btn wa" data-m="m0" href="#" target="_blank" rel="noopener"><span data-i="wa_s">WhatsApp</span></a>
+</div></header>
+
+<section class="hero" id="top">
+ <svg class="hex" id="hex" aria-hidden="true"></svg>
+ <div class="wrap">
+  <div>
+   <p class="kick" data-i="kick">Детейлинг-студия · Павлодар</p>
+   <h1><span class="mask"><span data-i="h1a">Детейлинг, свет</span></span><span class="mask"><span data-i="h1b">и оснащение авто —</span></span><span class="mask"><span class="shine" data-i="h1c">в одной студии</span></span></h1>
+   <p class="lead rv" data-i="lead">Полировка и керамика, защита кузова и салона, Bi-LED оптика, электропороги, доводчики дверей, камеры 360 и Starlink. Напишите модель — подскажем, что сделать.</p>
+   <div class="ctas rv">
+    <a class="btn wa" data-m="m1" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span data-i="cta">Узнать цену в WhatsApp</span></a>
+    <a class="btn ghost" href="#podbor" data-i="cta2">Подобрать услуги</a>
+   </div>
+   <div class="trust rv"><div><b>6 600+</b><span data-i="t1">подписчиков в Instagram</span></div><div><b>50</b><span data-i="t2">отзывов в 2ГИС</span></div><div><b>430</b><span data-i="t3">работ в Instagram</span></div></div>
+  </div>
+  <figure class="frame" id="frame"><img src="img/s580.jpg" alt="Mercedes S-класс в студии Pavlodar BGT" width="702" height="1244"><figcaption>Mercedes S 580</figcaption></figure>
+ </div>
+</section>
+
+<section class="sec alt">
+ <div class="wrap">
+  <h2 class="rv" data-i="wh">Почему везут к нам</h2>
+  <p class="sub rv" data-i="ws">Не нужно ездить по разным мастерским: кузов, салон, свет и электроника — в одном месте.</p>
+  <div class="why">
+   <div class="rv"><b data-i="w1h">Всё в одном месте</b><p data-i="w1p">За один визит на Land Cruiser 200 сделали доп. свет, новую оптику, руль в стиле TLC 300, химчистку, шумоизоляцию арок, полировку и керамику.</p></div>
+   <div class="rv"><b data-i="w2h">Премиум-авто</b><p data-i="w2p">Cadillac Escalade, Mercedes S-класс, Lexus LX 600, BMW X7, Land Cruiser 300 — доверяют нам свои машины.</p></div>
+   <div class="rv"><b>430</b><p data-i="w3p">публикаций с нашими работами в Instagram — смотрите, как мы делаем.</p></div>
+   <div class="rv"><b>50</b><p data-i="w4p">отзывов клиентов в 2ГИС.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="uslugi">
+ <div class="wrap">
+  <h2 class="rv" data-i="sh">Услуги</h2>
+  <p class="sub rv" data-i="ss">Цена зависит от модели и объёма работ. Напишите марку и модель в WhatsApp — посчитаем для вашего авто.</p>
+
+  <div class="grp rv"><h3 data-i="g1">Детейлинг</h3>
+   <div class="svc-photo"><img src="img/zashita.jpg" alt="Мастер работает над защитой кузова BMW" loading="lazy">
+   <div class="cards">
+    <div class="card" data-row="polirovka"><h4 data-f="name" data-i="s1">Полировка и керамика кузова</h4><p data-i="s1p">Возвращаем блеск и защищаем лак керамикой.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s1" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="zashita"><h4 data-f="name" data-i="s2">Защита кузова и салона</h4><p data-i="s2p">Бережём кузов и салон от сколов и износа.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s2" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="himchistka"><h4 data-f="name" data-i="s3">Химчистка салона</h4><p data-i="s3p">Чистый салон к зиме и после неё.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s3" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="tonirovka"><h4 data-f="name" data-i="s4">Тонировка</h4><p data-i="s4p">Тонировка стёкол вашего авто.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s4" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="antihrom"><h4 data-f="name" data-i="s5">Антихром</h4><p data-i="s5p">Чёрные молдинги и решётка вместо хрома — как на нашей BMW.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s5" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+   </div></div>
+  </div>
+
+  <div class="grp rv"><h3 data-i="g2">Автосвет</h3>
+   <div class="svc-photo"><img src="img/tlc200.jpg" alt="Land Cruiser 200 с новым светом" loading="lazy">
+   <div class="cards">
+    <div class="card" data-row="biled"><h4 data-f="name" data-i="s6">Bi-LED модули и оптика</h4><p data-i="s6p">Ставим Bi-LED модули, меняем переднюю и заднюю оптику.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s6" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="dopsvet"><h4 data-f="name" data-i="s7">Дополнительный свет</h4><p data-i="s7p">Доп. свет для трассы и бездорожья — как на нашем Land Cruiser 200.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s7" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+   </div></div>
+  </div>
+
+  <div class="grp rv"><h3 data-i="g3">Оснащение и комфорт</h3>
+   <div class="svc-photo"><img src="img/escalade.jpg" alt="Cadillac Escalade: подключение Starlink" loading="lazy">
+   <div class="cards">
+    <div class="card" data-row="porogi"><h4 data-f="name" data-i="s8">Электровыдвижные пороги</h4><p data-i="s8p">Пороги выезжают при открытии двери и прячутся при закрытии.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s8" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="dovodchiki"><h4 data-f="name" data-i="s9">Доводчики дверей</h4><p data-i="s9p">Дверь закрывается сама — тихо и плотно.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s9" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="kamery"><h4 data-f="name" data-i="s10">Камеры 360</h4><p data-i="s10p">Обзор вокруг машины на экране при парковке.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s10" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="starlink"><h4 data-f="name" data-i="s11">Starlink и задние мониторы</h4><p data-i="s11p">Ставили на Escalade, Lexus LX 600 и BMW G60.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s11" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="bagazhnik"><h4 data-f="name" data-i="s12">Электропривод багажника</h4><p data-i="s12p">Установка и ремонт — делали на Land Cruiser 300 GR.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s12" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="shumka"><h4 data-f="name" data-i="s13">Шумоизоляция арок</h4><p data-i="s13p">С антикоррозийным покрытием — тише в салоне, защищённее снизу.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s13" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+    <div class="card" data-row="tormoza"><h4 data-f="name" data-i="s14">Тормозная система</h4><p data-i="s14p">Работы по тормозной системе — уточните задачу в WhatsApp.</p><span class="pr"><span data-f="price" data-i="pq">Цена — в WhatsApp</span></span><a class="wa" data-m="q" data-q="s14" href="#" target="_blank" rel="noopener" data-i="ask">Спросить цену</a></div>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec alt" id="podbor">
+ <div class="wrap">
+  <h2 class="rv" data-i="ph">Подбор за минуту</h2>
+  <p class="sub rv" data-i="ps">Отметьте, что нужно, — сообщение в WhatsApp соберётся само. Ответим с ценой для вашей машины.</p>
+  <div class="pick">
+   <div>
+    <div class="step"><label for="car" data-i="p1">1. Ваш автомобиль</label><input type="text" id="car" data-ph="pph" placeholder="Например, Toyota Land Cruiser 200"></div>
+    <div class="step"><p data-i="p2">2. Что нужно</p><div class="chips" id="svc">
+     <button class="chip" data-row-opt="polirovka" data-k="s1" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="zashita" data-k="s2" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="himchistka" data-k="s3" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="tonirovka" data-k="s4" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="antihrom" data-k="s5" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="biled" data-k="s6" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="dopsvet" data-k="s7" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="porogi" data-k="s8" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="dovodchiki" data-k="s9" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="kamery" data-k="s10" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="starlink" data-k="s11" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="bagazhnik" data-k="s12" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="shumka" data-k="s13" aria-pressed="false"></button>
+     <button class="chip" data-row-opt="tormoza" data-k="s14" aria-pressed="false"></button>
+    </div></div>
+    <div class="step"><p data-i="p3">3. Когда удобно</p><div class="chips" id="when">
+     <button class="chip" data-k="wh1" aria-pressed="false"></button><button class="chip" data-k="wh2" aria-pressed="false"></button><button class="chip" data-k="wh3" aria-pressed="false"></button>
+    </div></div>
+   </div>
+   <div class="msg"><p><b data-i="p4">Ваше сообщение</b></p><pre id="pre"></pre><a class="btn wa" id="send" href="#" target="_blank" rel="noopener"><span data-i="psend">Отправить в WhatsApp</span></a></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="raboty">
+ <div class="wrap">
+  <h2 class="rv" data-i="gh">Наши работы</h2>
+  <p class="sub rv" data-i="gs">Каждую машину показываем в Instagram @bgt.pavlodar.</p>
+  <div class="gal">
+   <figure class="rv"><img src="img/s580.jpg" alt="" loading="lazy"><figcaption>Mercedes S-класс W223</figcaption></figure>
+   <figure class="rv"><img src="img/x7.jpg" alt="" loading="lazy"><figcaption data-i="c2">BMW X7 — обвес Paradigm</figcaption></figure>
+   <figure class="rv"><img src="img/tlc200.jpg" alt="" loading="lazy"><figcaption data-i="c3">Land Cruiser 200 — свет, оптика, полировка, керамика</figcaption></figure>
+   <figure class="rv"><img src="img/escalade.jpg" alt="" loading="lazy"><figcaption data-i="c4">Cadillac Escalade — Starlink и задние мониторы</figcaption></figure>
+   <figure class="rv"><img src="img/camry.jpg" alt="" loading="lazy"><figcaption data-i="c5">Toyota Camry 80 — оптика</figcaption></figure>
+   <figure class="rv"><img src="img/bmw5.jpg" alt="" loading="lazy"><figcaption data-i="c6">BMW — антихром</figcaption></figure>
+   <figure class="rv"><img src="img/zashita.jpg" alt="" loading="lazy"><figcaption data-i="c7">Защита кузова BMW</figcaption></figure>
+   <figure class="rv"><img src="img/tlc300.jpg" alt="" loading="lazy"><figcaption data-i="c8">Land Cruiser 300 GR — электропривод багажника</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="sec alt">
+ <div class="wrap">
+  <h2 class="rv" data-i="hh">Как записаться</h2>
+  <div class="steps">
+   <div class="rv"><h3 data-i="st1">Пишете в WhatsApp</h3><p data-i="st1p">Марка, модель и что хотите сделать.</p></div>
+   <div class="rv"><h3 data-i="st2">Называем цену</h3><p data-i="st2p">Считаем под вашу машину и объём работ.</p></div>
+   <div class="rv"><h3 data-i="st3">Договариваемся о дне</h3><p data-i="st3p">Выбираем удобное время заезда в студию.</p></div>
+   <div class="rv"><h3 data-i="st4">Забираете готовое авто</h3><p data-i="st4p">Показываем работу — и вы уезжаете.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap">
+  <div class="rev rv">
+   <div><b>50</b><p data-i="rp">отзывов наших клиентов в 2ГИС. Почитайте, что пишут о работе студии.</p></div>
+   <a class="btn ghost" href="https://2gis.kz/pavlodar/firm/70000001062540686/tab/reviews" target="_blank" rel="noopener" data-i="rall">Читать отзывы в 2ГИС</a>
+  </div>
+ </div>
+</section>
+
+<section class="sec alt">
+ <div class="wrap">
+  <h2 class="rv" data-i="qh">Вопросы и ответы</h2>
+  <details><summary data-i="q1">Сколько стоит?</summary><p data-i="a1">Цена зависит от модели и объёма работ. Напишите марку и модель в WhatsApp — назовём цену для вашего авто.</p></details>
+  <details><summary data-i="q2">Можно сделать несколько работ за один раз?</summary><p data-i="a2">Да. Например, на Land Cruiser 200 мы сделали доп. свет, новую оптику, руль в стиле TLC 300, химчистку салона, шумоизоляцию арок с антикором, полировку и керамику.</p></details>
+  <details><summary data-i="q3">Работаете с дорогими автомобилями?</summary><p data-i="a3">Да, к нам приезжают Cadillac Escalade, Mercedes S-класс W223, Lexus LX 600, BMW X7 и Land Cruiser 300.</p></details>
+  <details><summary data-i="q4">Где вы находитесь?</summary><p data-i="a4">Павлодар, улица Олжабай батыра, 6. Маршрут — в 2ГИС.</p></details>
+ </div>
+</section>
+
+<section class="sec" id="kontakty">
+ <div class="wrap cont">
+  <div>
+   <h2 class="rv" data-i="ch">Приезжайте в студию</h2>
+   <dl>
+    <div><dt data-i="c1">Адрес</dt><dd data-i="c1v">Павлодар, ул. Олжабай батыра, 6</dd></div>
+    <div><dt>WhatsApp</dt><dd><a class="wa" data-m="m0" href="#" target="_blank" rel="noopener" data-i="wa">Написать в WhatsApp</a></dd></div>
+    <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/bgt.pavlodar/" target="_blank" rel="noopener">@bgt.pavlodar</a></dd></div>
+    <div><dt>2ГИС</dt><dd><a href="https://2gis.kz/pavlodar/firm/70000001062540686" target="_blank" rel="noopener" data-i="map">Маршрут в 2ГИС</a></dd></div>
+   </dl>
+  </div>
+  <img class="rv" src="img/x7.jpg" alt="Студия Pavlodar BGT" loading="lazy" style="aspect-ratio:3/4;max-height:560px">
+ </div>
+</section>
+
+<footer><div class="wrap">Pavlodar BGT · <span data-i="foot">детейлинг-студия, Павлодар</span> · <span data-i="demo">Демо-версия сайта, подготовлено Verba</span> · <span data-i="kkn">ҚАЗ — на проверку носителю</span></div></footer>
+<div class="bar"><a class="btn wa" data-m="m1" href="#" target="_blank" rel="noopener"><span data-i="cta">Узнать цену в WhatsApp</span></a></div>
+<div class="lb" id="lb"><button id="lbx" data-i="close">Закрыть</button><img id="lbi" src="img/s580.jpg" alt=""></div>
+
+<script>
+var WA='77001791313';
+var T={
+ru:{demo:"Демо-версия сайта, подготовлено Verba",n1:"Услуги",n2:"Подбор",n3:"Работы",n4:"Контакты",wa_s:"WhatsApp",kick:"Детейлинг-студия · Павлодар",h1a:"Детейлинг, свет",h1b:"и оснащение авто —",h1c:"в одной студии",lead:"Полировка и керамика, защита кузова и салона, Bi-LED оптика, электропороги, доводчики дверей, камеры 360 и Starlink. Напишите модель — подскажем, что сделать.",cta:"Узнать цену в WhatsApp",cta2:"Подобрать услуги",t1:"подписчиков в Instagram",t2:"отзывов в 2ГИС",t3:"работ в Instagram",wh:"Почему везут к нам",ws:"Не нужно ездить по разным мастерским: кузов, салон, свет и электроника — в одном месте.",w1h:"Всё в одном месте",w1p:"За один визит на Land Cruiser 200 сделали доп. свет, новую оптику, руль в стиле TLC 300, химчистку, шумоизоляцию арок, полировку и керамику.",w2h:"Премиум-авто",w2p:"Cadillac Escalade, Mercedes S-класс, Lexus LX 600, BMW X7, Land Cruiser 300 — доверяют нам свои машины.",w3p:"публикаций с нашими работами в Instagram — смотрите, как мы делаем.",w4p:"отзывов клиентов в 2ГИС.",sh:"Услуги",ss:"Цена зависит от модели и объёма работ. Напишите марку и модель в WhatsApp — посчитаем для вашего авто.",g1:"Детейлинг",g2:"Автосвет",g3:"Оснащение и комфорт",s1:"Полировка и керамика кузова",s1p:"Возвращаем блеск и защищаем лак керамикой.",s2:"Защита кузова и салона",s2p:"Бережём кузов и салон от сколов и износа.",s3:"Химчистка салона",s3p:"Чистый салон к зиме и после неё.",s4:"Тонировка",s4p:"Тонировка стёкол вашего авто.",s5:"Антихром",s5p:"Чёрные молдинги и решётка вместо хрома — как на нашей BMW.",s6:"Bi-LED модули и оптика",s6p:"Ставим Bi-LED модули, меняем переднюю и заднюю оптику.",s7:"Дополнительный свет",s7p:"Доп. свет для трассы и бездорожья — как на нашем Land Cruiser 200.",s8:"Электровыдвижные пороги",s8p:"Пороги выезжают при открытии двери и прячутся при закрытии.",s9:"Доводчики дверей",s9p:"Дверь закрывается сама — тихо и плотно.",s10:"Камеры 360",s10p:"Обзор вокруг машины на экране при парковке.",s11:"Starlink и задние мониторы",s11p:"Ставили на Escalade, Lexus LX 600 и BMW G60.",s12:"Электропривод багажника",s12p:"Установка и ремонт — делали на Land Cruiser 300 GR.",s13:"Шумоизоляция арок",s13p:"С антикоррозийным покрытием — тише в салоне, защищённее снизу.",s14:"Тормозная система",s14p:"Работы по тормозной системе — уточните задачу в WhatsApp.",pq:"Цена — в WhatsApp",ask:"Спросить цену",ph:"Подбор за минуту",ps:"Отметьте, что нужно, — сообщение в WhatsApp соберётся само. Ответим с ценой для вашей машины.",p1:"1. Ваш автомобиль",pph:"Например, Toyota Land Cruiser 200",p2:"2. Что нужно",p3:"3. Когда удобно",wh1:"На этой неделе",wh2:"На следующей неделе",wh3:"Пока узнаю цену",p4:"Ваше сообщение",psend:"Отправить в WhatsApp",gh:"Наши работы",gs:"Каждую машину показываем в Instagram @bgt.pavlodar.",c2:"BMW X7 — обвес Paradigm",c3:"Land Cruiser 200 — свет, оптика, полировка, керамика",c4:"Cadillac Escalade — Starlink и задние мониторы",c5:"Toyota Camry 80 — оптика",c6:"BMW — антихром",c7:"Защита кузова BMW",c8:"Land Cruiser 300 GR — электропривод багажника",hh:"Как записаться",st1:"Пишете в WhatsApp",st1p:"Марка, модель и что хотите сделать.",st2:"Называем цену",st2p:"Считаем под вашу машину и объём работ.",st3:"Договариваемся о дне",st3p:"Выбираем удобное время заезда в студию.",st4:"Забираете готовое авто",st4p:"Показываем работу — и вы уезжаете.",rp:"отзывов наших клиентов в 2ГИС. Почитайте, что пишут о работе студии.",rall:"Читать отзывы в 2ГИС",qh:"Вопросы и ответы",q1:"Сколько стоит?",a1:"Цена зависит от модели и объёма работ. Напишите марку и модель в WhatsApp — назовём цену для вашего авто.",q2:"Можно сделать несколько работ за один раз?",a2:"Да. Например, на Land Cruiser 200 мы сделали доп. свет, новую оптику, руль в стиле TLC 300, химчистку салона, шумоизоляцию арок с антикором, полировку и керамику.",q3:"Работаете с дорогими автомобилями?",a3:"Да, к нам приезжают Cadillac Escalade, Mercedes S-класс W223, Lexus LX 600, BMW X7 и Land Cruiser 300.",q4:"Где вы находитесь?",a4:"Павлодар, улица Олжабай батыра, 6. Маршрут — в 2ГИС.",ch:"Приезжайте в студию",c1:"Адрес",c1v:"Павлодар, ул. Олжабай батыра, 6",wa:"Написать в WhatsApp",map:"Маршрут в 2ГИС",foot:"детейлинг-студия, Павлодар",kkn:"ҚАЗ — на проверку носителю",close:"Закрыть",m0:"Здравствуйте! Пишу с сайта Pavlodar BGT.",m1:"Здравствуйте! Хочу узнать цену для моего авто.",mq:"Здравствуйте! Сколько стоит «%s» для моего авто?",mcar:"Авто",mw:"Нужно",mt:"Когда"},
+kk:{demo:"Сайттың демо-нұсқасы, Verba дайындады",n1:"Қызметтер",n2:"Таңдау",n3:"Жұмыстар",n4:"Байланыс",wa_s:"WhatsApp",kick:"Детейлинг-студия · Павлодар",h1a:"Детейлинг, жарық",h1b:"және көлік жабдығы —",h1c:"бір студияда",lead:"Жылтырату мен керамика, кузов пен салонды қорғау, Bi-LED оптика, электр табалдырықтар, есік жапқыштар, 360 камералар және Starlink. Моделіңізді жазыңыз — не істеуге болатынын айтамыз.",cta:"WhatsApp-та бағасын білу",cta2:"Қызмет таңдау",t1:"Instagram жазылушысы",t2:"2ГИС-тегі пікір",t3:"Instagram-дағы жұмыс",wh:"Неге бізге әкеледі",ws:"Әр шеберханаға барудың қажеті жоқ: кузов, салон, жарық және электроника — бір жерде.",w1h:"Бәрі бір жерде",w1p:"Land Cruiser 200-ге бір келгенде қосымша жарық, жаңа оптика, TLC 300 стиліндегі руль, химиялық тазалау, доңғалақ қуысының шуылдан оқшаулауы, жылтырату және керамика жасадық.",w2h:"Премиум көліктер",w2p:"Cadillac Escalade, Mercedes S-класс, Lexus LX 600, BMW X7, Land Cruiser 300 — көліктерін бізге сеніп тапсырады.",w3p:"Instagram-дағы жұмыстарымыз туралы жарияланым — қалай жасайтынымызды көріңіз.",w4p:"2ГИС-тегі клиент пікірі.",sh:"Қызметтер",ss:"Бағасы модель мен жұмыс көлеміне байланысты. WhatsApp-қа маркасы мен моделін жазыңыз — көлігіңізге есептейміз.",g1:"Детейлинг",g2:"Автожарық",g3:"Жабдық және жайлылық",s1:"Кузовты жылтырату және керамика",s1p:"Жылтырын қайтарып, лакты керамикамен қорғаймыз.",s2:"Кузов пен салонды қорғау",s2p:"Кузов пен салонды сызат пен тозудан сақтаймыз.",s3:"Салонды химиялық тазалау",s3p:"Қысқа дейін де, қыстан кейін де таза салон.",s4:"Тонировка",s4p:"Көлігіңіздің әйнектерін тонировкалау.",s5:"Антихром",s5p:"Хромның орнына қара молдинг пен тор — біздің BMW-дегідей.",s6:"Bi-LED модульдер мен оптика",s6p:"Bi-LED модульдер орнатамыз, алдыңғы және артқы оптиканы ауыстырамыз.",s7:"Қосымша жарық",s7p:"Трасса мен жолсыздыққа арналған қосымша жарық — біздің Land Cruiser 200-дегідей.",s8:"Электр табалдырықтар",s8p:"Есік ашылғанда шығып, жабылғанда жасырынады.",s9:"Есік жапқыштар",s9p:"Есік өзі жабылады — тыныш әрі тығыз.",s10:"360 камералар",s10p:"Тұраққа қойғанда экранда көліктің айналасы көрінеді.",s11:"Starlink және артқы мониторлар",s11p:"Escalade, Lexus LX 600 және BMW G60-қа орнаттық.",s12:"Жүксалғыштың электр жетегі",s12p:"Орнату және жөндеу — Land Cruiser 300 GR-да жасадық.",s13:"Доңғалақ қуысын шуылдан оқшаулау",s13p:"Коррозияға қарсы жабынмен — салон тыныш, асты қорғалған.",s14:"Тежеу жүйесі",s14p:"Тежеу жүйесі бойынша жұмыстар — міндетіңізді WhatsApp-та нақтылаңыз.",pq:"Бағасы — WhatsApp-та",ask:"Бағасын сұрау",ph:"Бір минутта таңдау",ps:"Керегін белгілеңіз — WhatsApp хабарламасы өзі жиналады. Көлігіңіздің бағасымен жауап береміз.",p1:"1. Көлігіңіз",pph:"Мысалы, Toyota Land Cruiser 200",p2:"2. Не керек",p3:"3. Қашан ыңғайлы",wh1:"Осы аптада",wh2:"Келесі аптада",wh3:"Әзірге бағасын білемін",p4:"Сіздің хабарламаңыз",psend:"WhatsApp-қа жіберу",gh:"Біздің жұмыстар",gs:"Әр көлікті Instagram @bgt.pavlodar-да көрсетеміз.",c2:"BMW X7 — Paradigm обвесі",c3:"Land Cruiser 200 — жарық, оптика, жылтырату, керамика",c4:"Cadillac Escalade — Starlink және артқы мониторлар",c5:"Toyota Camry 80 — оптика",c6:"BMW — антихром",c7:"BMW кузовын қорғау",c8:"Land Cruiser 300 GR — жүксалғыштың электр жетегі",hh:"Қалай жазылуға болады",st1:"WhatsApp-қа жазасыз",st1p:"Маркасы, моделі және не істегіңіз келеді.",st2:"Бағасын айтамыз",st2p:"Көлігіңіз бен жұмыс көлеміне қарай есептейміз.",st3:"Күнін келісеміз",st3p:"Студияға келудің ыңғайлы уақытын таңдаймыз.",st4:"Дайын көлікті аласыз",st4p:"Жұмысты көрсетеміз — сіз жолға шығасыз.",rp:"2ГИС-тегі клиенттеріміздің пікірі. Студия жұмысы туралы не жазатынын оқыңыз.",rall:"2ГИС-те пікірлерді оқу",qh:"Сұрақтар мен жауаптар",q1:"Қанша тұрады?",a1:"Бағасы модель мен жұмыс көлеміне байланысты. WhatsApp-қа маркасы мен моделін жазыңыз — көлігіңіздің бағасын айтамыз.",q2:"Бірнеше жұмысты бір рет жасауға бола ма?",a2:"Иә. Мысалы, Land Cruiser 200-ге қосымша жарық, жаңа оптика, TLC 300 стиліндегі руль, салонды химиялық тазалау, коррозияға қарсы жабынмен доңғалақ қуысын оқшаулау, жылтырату және керамика жасадық.",q3:"Қымбат көліктермен жұмыс істейсіз бе?",a3:"Иә, бізге Cadillac Escalade, Mercedes S-класс W223, Lexus LX 600, BMW X7 және Land Cruiser 300 келеді.",q4:"Қай жердесіздер?",a4:"Павлодар, Олжабай батыр көшесі, 6. Бағыт — 2ГИС-те.",ch:"Студияға келіңіз",c1:"Мекенжай",c1v:"Павлодар, Олжабай батыр к-сі, 6",wa:"WhatsApp-қа жазу",map:"2ГИС-тегі бағыт",foot:"детейлинг-студия, Павлодар",kkn:"ҚАЗ — тіл иесінің тексеруіне",close:"Жабу",m0:"Сәлеметсіз бе! Pavlodar BGT сайтынан жазып отырмын.",m1:"Сәлеметсіз бе! Көлігімнің бағасын білгім келеді.",mq:"Сәлеметсіз бе! Менің көлігіме «%s» қанша тұрады?",mcar:"Көлік",mw:"Керегі",mt:"Қашан"},
+en:{demo:"Demo version of the website, prepared by Verba",n1:"Services",n2:"Quick pick",n3:"Works",n4:"Contacts",wa_s:"WhatsApp",kick:"Detailing studio · Pavlodar",h1a:"Detailing, lighting",h1b:"and car upgrades —",h1c:"in one studio",lead:"Polishing and ceramic coating, body and interior protection, Bi-LED optics, power running boards, soft-close doors, 360 cameras and Starlink. Send us your model and we will suggest what to do.",cta:"Get a price on WhatsApp",cta2:"Pick services",t1:"Instagram followers",t2:"reviews on 2GIS",t3:"works on Instagram",wh:"Why drivers come to us",ws:"No need to go round different workshops: body, interior, lighting and electronics in one place.",w1h:"All in one place",w1p:"In one visit a Land Cruiser 200 got extra lights, new optics, a TLC 300-style wheel, interior cleaning, wheel-arch soundproofing, polishing and ceramic.",w2h:"Premium cars",w2p:"Cadillac Escalade, Mercedes S-Class, Lexus LX 600, BMW X7, Land Cruiser 300 owners trust us with their cars.",w3p:"posts with our work on Instagram — see how we do it.",w4p:"client reviews on 2GIS.",sh:"Services",ss:"The price depends on the model and scope. Send the make and model on WhatsApp and we will quote for your car.",g1:"Detailing",g2:"Lighting",g3:"Equipment and comfort",s1:"Polishing and ceramic coating",s1p:"We bring back the shine and protect the paint with ceramic.",s2:"Body and interior protection",s2p:"We protect the body and interior from chips and wear.",s3:"Interior deep cleaning",s3p:"A clean interior before and after winter.",s4:"Window tinting",s4p:"Tinting for your car's windows.",s5:"Chrome delete",s5p:"Black trims and grille instead of chrome, as on our BMW.",s6:"Bi-LED modules and optics",s6p:"We fit Bi-LED modules and replace front and rear optics.",s7:"Extra lights",s7p:"Extra lights for highway and off-road, as on our Land Cruiser 200.",s8:"Power running boards",s8p:"They slide out when the door opens and hide when it closes.",s9:"Soft-close doors",s9p:"The door closes by itself, quietly and tightly.",s10:"360 cameras",s10p:"A view around the car on screen when parking.",s11:"Starlink and rear monitors",s11p:"Fitted on an Escalade, Lexus LX 600 and BMW G60.",s12:"Power tailgate",s12p:"Installation and repair, done on a Land Cruiser 300 GR.",s13:"Wheel-arch soundproofing",s13p:"With anti-corrosion coating: a quieter cabin and protected underside.",s14:"Brake system",s14p:"Brake system work — describe your task on WhatsApp.",pq:"Price on WhatsApp",ask:"Ask the price",ph:"Pick in a minute",ps:"Tick what you need and the WhatsApp message builds itself. We reply with a price for your car.",p1:"1. Your car",pph:"For example, Toyota Land Cruiser 200",p2:"2. What you need",p3:"3. When suits you",wh1:"This week",wh2:"Next week",wh3:"Just checking the price",p4:"Your message",psend:"Send on WhatsApp",gh:"Our work",gs:"We show every car on Instagram @bgt.pavlodar.",c2:"BMW X7 — Paradigm body kit",c3:"Land Cruiser 200 — lights, optics, polishing, ceramic",c4:"Cadillac Escalade — Starlink and rear monitors",c5:"Toyota Camry 80 — optics",c6:"BMW — chrome delete",c7:"BMW body protection",c8:"Land Cruiser 300 GR — power tailgate",hh:"How to book",st1:"Message us on WhatsApp",st1p:"Make, model and what you want done.",st2:"We give a price",st2p:"Calculated for your car and the scope of work.",st3:"We agree on a day",st3p:"We pick a convenient time to bring the car in.",st4:"Pick up your car",st4p:"We show you the work and you drive off.",rp:"client reviews on 2GIS. Read what people say about the studio.",rall:"Read reviews on 2GIS",qh:"Questions and answers",q1:"How much does it cost?",a1:"It depends on the model and scope. Send the make and model on WhatsApp and we will quote for your car.",q2:"Can you do several jobs at once?",a2:"Yes. For example, a Land Cruiser 200 got extra lights, new optics, a TLC 300-style wheel, interior cleaning, wheel-arch soundproofing with anti-corrosion, polishing and ceramic.",q3:"Do you work with premium cars?",a3:"Yes, we work on Cadillac Escalade, Mercedes S-Class W223, Lexus LX 600, BMW X7 and Land Cruiser 300.",q4:"Where are you?",a4:"Pavlodar, 6 Olzhabay Batyr St. Route in 2GIS.",ch:"Visit the studio",c1:"Address",c1v:"Pavlodar, 6 Olzhabay Batyr St",wa:"Message on WhatsApp",map:"Route in 2GIS",foot:"detailing studio, Pavlodar",kkn:"KAZ — for native speaker review",close:"Close",m0:"Hello! I'm writing from the Pavlodar BGT website.",m1:"Hello! I'd like a price for my car.",mq:"Hello! How much is \"%s\" for my car?",mcar:"Car",mw:"Need",mt:"When"}};
+var L='ru';
+function t(k){return (T[L]&&T[L][k])||T.ru[k]||''}
+function wa(txt){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(txt)}
+function nm(k){var row=document.querySelector('.card [data-i="'+k+'"]');return row&&L==='ru'?row.textContent:t(k)}
+function setLang(l){L=l;document.documentElement.lang=l;
+ document.querySelectorAll('[data-i]').forEach(function(e){var k=e.getAttribute('data-i');if(T[l][k]!==undefined&&!(e.closest('[data-row]')&&e.dataset.f&&e.dataset.sheet))e.textContent=T[l][k]});
+ document.querySelectorAll('[data-ph]').forEach(function(e){e.placeholder=t(e.dataset.ph)});
+ document.querySelectorAll('.chip[data-k]').forEach(function(e){e.textContent=nm(e.dataset.k)});
+ document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});
+ links();build();try{localStorage.setItem('bgt_l',l)}catch(e){}}
+function links(){document.querySelectorAll('a.wa').forEach(function(a){if(a.id==='send')return;var m=a.dataset.m;
+ a.href=m==='q'?wa(t('mq').replace('%s',nm(a.dataset.q))):wa(t(m))})}
+function build(){var car=document.getElementById('car').value.trim();
+ var s=[].map.call(document.querySelectorAll('#svc .chip[aria-pressed=true]'),function(c){return c.textContent});
+ var w=document.querySelector('#when .chip[aria-pressed=true]');
+ var txt=t('m1')+(car?'\n'+t('mcar')+': '+car:'')+(s.length?'\n'+t('mw')+': '+s.join(', '):'')+(w?'\n'+t('mt')+': '+w.textContent:'');
+ document.getElementById('pre').textContent=txt;document.getElementById('send').href=wa(txt)}
+document.querySelectorAll('#svc .chip').forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');build()})});
+document.querySelectorAll('#when .chip').forEach(function(c){c.addEventListener('click',function(){var on=c.getAttribute('aria-pressed')==='true';document.querySelectorAll('#when .chip').forEach(function(x){x.setAttribute('aria-pressed','false')});c.setAttribute('aria-pressed',!on);build()})});
+document.getElementById('car').addEventListener('input',build);
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+/* lightbox */
+var lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
+document.querySelectorAll('.gal figure').forEach(function(f){f.addEventListener('click',function(){lbi.src=f.querySelector('img').src;lbi.alt=f.textContent;lb.classList.add('on')})});
+lb.addEventListener('click',function(e){if(e.target!==lbi)lb.classList.remove('on')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+/* hex ceiling — like the studio's lamps */
+(function(){var s=document.getElementById('hex'),W=1400,H=800,r=70,h=r*Math.sqrt(3),out='',i=0;s.setAttribute('viewBox','0 0 '+W+' '+H);s.setAttribute('preserveAspectRatio','xMidYMid slice');
+ for(var y=0,row=0;y<H+h;y+=h/2,row++){for(var x=(row%2?r*1.5:0);x<W+r*2;x+=r*3){var p='';for(var k=0;k<6;k++){var a=Math.PI/3*k;p+=(k?'L':'M')+(x+r*Math.cos(a)).toFixed(1)+' '+(y+r*Math.sin(a)).toFixed(1)}
+ i++;out+='<path d="'+p+'Z"'+(i%5===0?' class="lit" style="animation-delay:'+((i*0.37)%5.5).toFixed(2)+'s"':'')+'/>'}}s.innerHTML=out})();
+/* reveal */
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
+document.querySelectorAll('.rv,.mask,#frame').forEach(function(e){io?io.observe(e):e.classList.add('in')});
+var sl=null;try{sl=localStorage.getItem('bgt_l')}catch(e){}
+setLang(sl&&T[sl]?sl:'ru');
+/* sheet: name from table only for ru; keep chips in sync */
+window.onSheet=function(rows){rows.forEach(function(x){if(x.name&&L==='ru'){document.querySelectorAll('[data-row-opt="'+x.kod+'"]').forEach(function(o){o.textContent=x.name})}});links();build()};
+</script>
+<script>
+/* ЦЕНЫ И УСЛУГИ ИЗ GOOGLE ТАБЛИЦЫ ВЛАДЕЛЬЦА (Verba, Z-584). Универсальный загрузчик.
+   Таблица: Раздел | Код (не менять) | Название | Цена | Цена 2 | Показывать (да/нет).
+   Разметка: контейнер строки  data-row="КОД"
+             внутри            data-f="name" / data-f="price" / data-f="price2"
+             пункты подбора    data-row-opt="КОД"  (прячутся вместе с карточкой)
+   Пустая ячейка — остаётся текст страницы. Таблица недоступна — остаётся страница как есть.
+   Особое (калькуляторы, цены в текстах) — window.onSheet(rows) на сайте. */
+(function(){
+var ID='1ybUOxU0ZImOvdb1twPP6ps6ClFv7lOWR1BtsqKeS_CU';
+if(!ID||ID.indexOf('__')===0)return;
+function csv(t){var rows=[],r=[],f='',q=false;for(var i=0;i<t.length;i++){var c=t[i];
+  if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
+  else if(c=='"')q=true;else if(c==','){r.push(f);f=''}else if(c=='\n'){r.push(f);rows.push(r);r=[];f=''}else if(c!='\r')f+=c}
+  if(f||r.length){r.push(f);rows.push(r)}return rows}
+function lang(){var l=(document.documentElement.lang||'ru').slice(0,2);return l==='en'?'en':'ru'}
+function money(v){v=String(v||'').trim();if(!v)return null;
+  var L=(document.documentElement.lang||'ru').slice(0,2);
+  var t=v.replace(/\d(?:[\d\s\u00a0]*\d)?/g,function(m){var n=parseInt(m.replace(/\D/g,''),10);
+    return L==='en'?n.toLocaleString('en-US'):n.toLocaleString('ru-RU').replace(/\s/g,' ')})
+   .replace(/\s*(₸|тг|тенге)?\s*$/i,'');
+  if(/₸|тг|тенге/i.test(v)||/\d\s*$/.test(v))t+=' ₸';
+  return t.replace(/^(от|до)\s+(.*)$/i,function(m,w,x){w=w.toLowerCase();
+    if(L==='en')return (w==='от'?'from ':'up to ')+x;
+    if(L==='kk')return x+(w==='от'?'-ден':'-ге дейін');
+    return w+' '+x})}
+/* Z-592-Г: ячейки таблицы — данные, а не разметка. Знаки HTML убираются здесь, один раз,
+   чтобы ни один onSheet сайта не вставил текст владельца в страницу как код (innerHTML). */
+function bez(v){return String(v==null?'':v).replace(/[<>`]/g,'').replace(/"/g,'\u201d').replace(/'/g,'\u2019')}
+var ROWS=null;
+/* поля только своей строки — вложенные data-row не задеваем */
+function own(el,f){return Array.prototype.filter.call(el.querySelectorAll('[data-f='+f+']'),function(n){return n.closest('[data-row]')===el})}
+function apply(){if(!ROWS)return;ROWS.forEach(function(x){
+  document.querySelectorAll('[data-row="'+x.kod+'"]').forEach(function(el){
+    el.style.display=x.on?'':'none';
+    if(x.name&&(document.documentElement.lang||'ru').slice(0,2)==='ru')own(el,'name').forEach(function(n){n.textContent=x.name});
+    var p=money(x.price),p2=money(x.price2);
+    if(p)own(el,'price').forEach(function(n){n.textContent=p});
+    if(p2)own(el,'price2').forEach(function(n){n.textContent=p2});});
+  document.querySelectorAll('[data-row-opt="'+x.kod+'"]').forEach(function(o){o.style.display=x.on?'':'none'});});
+  if(typeof window.onSheet==='function')try{window.onSheet(ROWS)}catch(e){}}
+fetch('https://docs.google.com/spreadsheets/d/'+ID+'/export?format=csv',{cache:'no-store'}) /* export, не gviz: gviz теряет «от 15000» среди чисел */
+ .then(function(r){return r.ok?r.text():Promise.reject()}).then(function(t){
+  ROWS=csv(t).slice(1).filter(function(r){return r[1]&&r[1].trim()}).map(function(r){return{
+    razdel:bez((r[0]||'').trim()),kod:bez(r[1].trim().toLowerCase()),name:bez((r[2]||'').trim()),price:bez(r[3]),price2:bez(r[4]),
+    on:!/^\s*(нет|no|жоқ|0)\s*$/i.test(r[5]||'')}});
+  window.SHEET_ROWS=ROWS;apply();
+  /* после смены языка — применить снова */
+  new MutationObserver(apply).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ }).catch(function(){});
+})();
+</script>
+
+</body>
+</html>
